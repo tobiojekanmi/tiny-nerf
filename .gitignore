@@ -1,0 +1,80 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+env/
+
+# Pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# =========================
+# Jupyter / Notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# PyTorch / Training Artifacts
+# =========================
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# TensorBoard logs
+runs/
+logs/
+events.out.tfevents.*
+
+# Saved outputs
+outputs/
+renders/
+results/
+
+# =========================
+# Dataset files
+# =========================
+data/
+datasets/
+*.npz
+*.npy
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Misc
+# =========================
+*.log
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.cache/
